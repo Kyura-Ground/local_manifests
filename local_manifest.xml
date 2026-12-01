@@ -2,19 +2,10 @@
 <manifest>
     <remote name="Kyura" fetch="https://github.com/Kyura-Ground/" />
 
-    <!-- SDM660 with the Linux 4.4 HAL stack still selects msm8998. -->
-    <project path="hardware/qcom-caf/msm8998/audio" name="LineageOS/android_hardware_qcom_audio" revision="lineage-23.2-caf-msm8998" remote="github" clone-depth="1" />
-    <project path="hardware/qcom-caf/msm8998/display" name="LineageOS/android_hardware_qcom_display" revision="lineage-23.2-caf-msm8998" remote="github" clone-depth="1" />
-    <project path="hardware/qcom-caf/msm8998/media" name="LineageOS/android_hardware_qcom_media" revision="lineage-23.2-caf-msm8998" remote="github" clone-depth="1" />
-    <extend-project name="LineageOS/android_hardware_qcom-caf_common" path="hardware/qcom-caf/common">
-        <linkfile src="os_pickup.bp" dest="hardware/qcom-caf/msm8998/Android.bp" />
-    </extend-project>
-    <!-- The A17 power HAL requires the newer QSSI display AIDL stack. -->
-    <extend-project name="LineageOS/android_vendor_qcom_opensource_power" path="vendor/qcom/opensource/power" revision="lineage-23.2" />
-
-    <project path="device/asus/X00TD" name="android_device_asus_X00TD-4.4" revision="lineage-24.0" remote="Kyura" clone-depth="1" />
-    <project path="device/asus/sdm660-common" name="android_device_asus_sdm660-common-4.4" revision="lineage-24.0" remote="Kyura" clone-depth="1" />
-    <project path="vendor/asus" name="proprietary_vendor_asus_sdm660-4.4" revision="lineage-24.0" remote="Kyura" clone-depth="1" />
-    <project path="kernel/asus/sdm660" name="android_kernel_asus_sdm660-4.4" revision="lineage-24.0" remote="Kyura" clone-depth="1" clone-submodules="true" />
+    <!-- ArrowOS-HK 13.1: X00TD with the SDM660 QSSI stack and Linux 4.19. -->
+    <project path="device/asus/X00TD" name="android_device_asus_X00TD-4.19" revision="Arrow" remote="Kyura" clone-depth="1" />
+    <project path="device/asus/sdm660-common" name="android_device_asus_sdm660-common-4.19" revision="Arrow" remote="Kyura" clone-depth="1" />
+    <project path="vendor/asus" name="proprietary_vendor_asus-4.19" revision="Arrow" remote="Kyura" clone-depth="1" />
+    <project path="kernel/asus/sdm660" name="android_kernel_asus_sdm660-4.19" revision="Arrow" remote="Kyura" clone-depth="1" />
     <project path="vendor/lineage-priv/keys" name="public-keys" remote="Kyura" revision="lineage-24.0" clone-depth="1" />
 </manifest>
