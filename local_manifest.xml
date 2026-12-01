@@ -8,6 +8,9 @@
     <extend-project name="android_hardware_qcom_display" path="hardware/qcom-caf/sdm660/display" remote="LineageOS" revision="lineage-20.0-caf-sdm660" />
     <extend-project name="android_hardware_qcom_media" path="hardware/qcom-caf/sdm660/media" remote="LineageOS" revision="lineage-20.0-caf-sdm660" />
 
+    <!-- Keep Quick Settings Wi-Fi usage within location permissions. -->
+    <extend-project name="android_frameworks_base" path="frameworks/base" remote="Kyura" revision="Arrow" />
+
     <!-- ArrowOS-HK 13.1: X00TD with the SDM660 QSSI stack and Linux 4.19. -->
     <project path="device/asus/X00TD" name="android_device_asus_X00TD-4.19" revision="Arrow" remote="Kyura" clone-depth="1" />
     <project path="device/asus/sdm660-common" name="android_device_asus_sdm660-common-4.19" revision="Arrow" remote="Kyura" clone-depth="1" />
