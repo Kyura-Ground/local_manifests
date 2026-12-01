@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
     <remote name="Kyura" fetch="https://github.com/Kyura-Ground/" />
+    <remote name="LineageOS" fetch="https://github.com/LineageOS/" />
+
+    <!-- Use the Android 13 SDM660 HALs selected by the original device tree. -->
+    <extend-project name="android_hardware_qcom_audio" path="hardware/qcom-caf/sdm660/audio" remote="LineageOS" revision="lineage-20.0-caf-sdm660" />
+    <extend-project name="android_hardware_qcom_display" path="hardware/qcom-caf/sdm660/display" remote="LineageOS" revision="lineage-20.0-caf-sdm660" />
+    <extend-project name="android_hardware_qcom_media" path="hardware/qcom-caf/sdm660/media" remote="LineageOS" revision="lineage-20.0-caf-sdm660" />
 
     <!-- ArrowOS-HK 13.1: X00TD with the SDM660 QSSI stack and Linux 4.19. -->
     <project path="device/asus/X00TD" name="android_device_asus_X00TD-4.19" revision="Arrow" remote="Kyura" clone-depth="1" />
