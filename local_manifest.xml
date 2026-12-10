@@ -9,9 +9,9 @@
     <extend-project name="android_hardware_qcom_media" path="hardware/qcom-caf/sdm660/media" remote="LineageOS" revision="lineage-20.0-caf-sdm660" />
 
     <!-- ArrowOS-HK 13.1: X00TD with the SDM660 QSSI stack and Linux 4.19. -->
-    <project path="device/asus/X00TD" name="android_device_asus_X00TD-4.19" revision="Arrow" remote="Kyura" clone-depth="1" />
-    <project path="device/asus/sdm660-common" name="android_device_asus_sdm660-common-4.19" revision="Arrow" remote="Kyura" clone-depth="1" />
-    <project path="vendor/asus" name="proprietary_vendor_asus-4.19" revision="Arrow" remote="Kyura" clone-depth="1" />
-    <project path="kernel/asus/sdm660" name="android_kernel_asus_sdm660-4.19" revision="Arrow" remote="Kyura" clone-depth="1" />
+    <project path="device/asus/X00TD" name="android_device_asus_X00TD-4.19" revision="arrow-13.1_ext" remote="Kyura" clone-depth="1" />
+    <project path="device/asus/sdm660-common" name="android_device_asus_sdm660-common-4.19" revision="arrow-13.1_ext" remote="Kyura" clone-depth="1" />
+    <project path="vendor/asus" name="proprietary_vendor_asus-4.19" revision="lineage-20.0" remote="Kyura" clone-depth="1" />
+    <project path="kernel/asus/sdm660" name="android_kernel_asus_sdm660-4.19" revision="lineage-20.0" remote="Kyura" clone-depth="1" />
     <project path="vendor/lineage-priv/keys" name="public-keys" remote="Kyura" revision="lineage-24.0" clone-depth="1" />
 </manifest>
