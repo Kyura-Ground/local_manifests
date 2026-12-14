@@ -9,6 +9,12 @@
              revision="lineage-24.0-caf-sdm660" groups="qcom,sdm660"
              clone-depth="1" />
 
+    <remove-project name="LineageOS/android_vendor_qcom_opensource_display"
+                    path="vendor/qcom/opensource/display" />
+    <project path="vendor/qcom/opensource/display"
+             name="android_vendor_qcom_opensource_display" remote="Kyura"
+             revision="lineage-24.0" groups="qcom" clone-depth="1" />
+
     <project path="device/asus/X00TD"
              name="android_device_asus_X00TD-4.19" remote="Kyura"
              revision="lineage-24.0" clone-depth="1" />
