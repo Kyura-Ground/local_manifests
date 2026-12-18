@@ -2,6 +2,12 @@
 <manifest>
     <remote name="Kyura" fetch="https://github.com/Kyura-Ground/" />
 
+    <remove-project name="LineageOS/android_hardware_lineage_interfaces"
+                    path="hardware/lineage/interfaces" />
+    <project path="hardware/lineage/interfaces"
+             name="android_hardware_lineage_interfaces" remote="Kyura"
+             revision="lineage-24.0" clone-depth="1" />
+
     <remove-project name="LineageOS/android_hardware_qcom_audio"
                     path="hardware/qcom-caf/sdm660/audio" />
     <project path="hardware/qcom-caf/sdm660/audio"
